@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>og</title>
+<link rel="stylesheet" href="/styles.css">
+<style>
+  html, body { margin: 0; }
+  body { width: 1200px; height: 630px; overflow: hidden; }
+  .card {
+    width: 1200px; height: 630px;
+    background: var(--paper); color: var(--ink);
+    padding: 56px 84px;
+    display: grid; grid-template-rows: auto 1fr auto;
+    font-family: var(--font-mono);
+  }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .m { font-size: 20px; letter-spacing: .07em; }
+  .m--soft { color: var(--ink-soft); }
+  .mid { display: flex; flex-direction: column; justify-content: center; }
+  .n {
+    margin: 0; font-family: var(--font-display); font-weight: 400;
+    font-size: 136px; line-height: .92; letter-spacing: -.022em;
+  }
+  .n span { display: block; }
+  .n span + span { padding-left: .36em; }
+  .r { width: 88px; height: 1px; background: var(--ink); margin: 30px 0 20px; border: 0; }
+  .l { font-size: 20px; letter-spacing: .07em; }
+  .l i { display: block; font-style: normal; color: var(--ink-soft); margin-top: 8px; }
+  .grain { position: absolute; inset: 0; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="row">
+      <p class="m">Warsaw</p>
+      <p class="m m--soft">cybulski.co</p>
+    </div>
+    <div class="mid">
+      <h1 class="n"><span>Krzysztof</span><span>Cybulski</span></h1>
+      <div class="r"></div>
+      <p class="l">Engineer. Builder.<i>Warsaw, Poland</i></p>
+    </div>
+    <div class="row"><p class="m m--soft">github &nbsp;·&nbsp; linkedin &nbsp;·&nbsp; email</p></div>
+  </div>
+  <div class="grain"></div>
+</body>
+</html>

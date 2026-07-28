@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Krzysztof Cybulski</title>
+<meta name="description" content="Engineer. Builder. Warsaw.">
+<link rel="canonical" href="https://cybulski.co/">
+
+<meta name="theme-color" content="#F4F1EC">
+<meta name="color-scheme" content="light">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Krzysztof Cybulski">
+<meta property="og:description" content="Engineer. Builder. Warsaw.">
+<meta property="og:url" content="https://cybulski.co/">
+<meta property="og:image" content="https://cybulski.co/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Krzysztof Cybulski — Engineer. Builder. Warsaw.">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preload" href="/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+
+<noscript><style>
+  .name__word, .rule, .lede, .links, .page__row .meta { opacity: 1 !important; transform: none !important; }
+</style></noscript>
+
+<script>
+  /* Hold the entrance until the display face has resolved, so the reveal
+     happens once instead of re-flowing mid-animation. Always resolves. */
+  (function () {
+    var reveal = function () { document.documentElement.classList.add('is-ready'); };
+    var done = false;
+    var once = function () { if (!done) { done = true; reveal(); } };
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(once);
+      setTimeout(once, 1200);
+    } else {
+      addEventListener('load', once);
+      setTimeout(once, 400);
+    }
+  })();
+</script>
+</head>
+
+<body>
+<div class="page">
+
+  <header class="page__row">
+    <p class="meta" id="place">
+      Warsaw<span class="meta__sep">·</span><time class="meta__time" id="clock" aria-label="Local time in Warsaw"></time>
+    </p>
+    <p class="meta meta--soft">&copy;<span id="year">2026</span></p>
+  </header>
+
+  <main class="stage">
+    <h1 class="name">
+      <span class="name__mask"><span class="name__word">Krzysztof</span></span>
+      <span class="name__mask name__mask--indent"><span class="name__word">Cybulski</span></span>
+    </h1>
+
+    <hr class="rule" aria-hidden="true">
+
+    <p class="lede">
+      <span class="lede__strong">Engineer. Builder.</span>
+      <span class="lede__soft">Warsaw, Poland</span>
+    </p>
+  </main>
+
+  <footer class="page__row page__row--footer">
+    <nav class="links" aria-label="Elsewhere">
+      <a class="link" href="https://github.com/krzysztofcybulski" rel="me noopener">github<span class="link__arrow" aria-hidden="true">↗</span></a>
+      <a class="link" href="https://www.linkedin.com/in/krzysztofcybulski/" rel="me noopener">linkedin<span class="link__arrow" aria-hidden="true">↗</span></a>
+      <a class="link" id="mail" tabindex="0" role="link" aria-label="Email Krzysztof">email<span class="link__arrow" aria-hidden="true">↗</span></a>
+    </nav>
+    <p class="meta meta--soft">cybulski.co</p>
+  </footer>
+
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Krzysztof Cybulski",
+  "url": "https://cybulski.co/",
+  "jobTitle": "Software Engineer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Warsaw", "addressCountry": "PL" },
+  "sameAs": [
+    "https://github.com/krzysztofcybulski",
+    "https://www.linkedin.com/in/krzysztofcybulski/"
+  ]
+}
+</script>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
